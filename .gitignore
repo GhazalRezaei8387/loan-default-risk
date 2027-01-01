@@ -1,0 +1,23 @@
+# data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# models / reports
+models/*
+!models/.gitkeep
+reports/figures/*.png
+
+# os / ide
+.DS_Store
+.vscode/
+.idea/
